@@ -1,60 +1,25 @@
-# AI-Study-Assistant
-AI powered study assistant for students
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Study Assistant</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f1f5f9;
-      margin: 0;
-      padding: 30px 15px;
-    }
-    .container {
-      max-width: 600px;
-      margin: auto;
-      background: white;
-      padding: 25px;
-      border-radius: 15px;
-    }
-    h1 { color: #2563eb; }
-    textarea {
-      width: 100%;
-      height: 100px;
-      padding: 10px;
-      box-sizing: border-box;
-    }
-    button {
-      background: #2563eb;
-      color: white;
-      border: 0;
-      padding: 12px 20px;
-      border-radius: 8px;
-      margin-top: 10px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Study Assistant</title>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>AI Study Assistant</h1>
-    <p>Ask questions and improve your learning.</p>
-    <textarea id="question" placeholder="Write your study question..."></textarea>
-    <br>
-    <button onclick="askQuestion()">Ask AI</button>
-    <h3>Answer:</h3>
-    <p id="answer">Your answer will appear here.</p>
-  </div>
-  <script>
-    function askQuestion() {
-      const question = document.getElementById("question").value;
-      document.getElementById("answer").innerText =
-        question ? "Your question: " + question :
-        "Please enter a question.";
-    }
-  </script>
-</body>
-</html>
+<header><div class="brand">📚 AI Study Assistant</div><p>Your friendly partner for learning</p></header>
+<main>
+  <section class="intro">
+    <h1>Learn smarter, one question at a time.</h1>
+    <p>Ask questions, understand difficult topics, and get simple explanations.</p>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Study Chat</h2><span id="status">Checking services…</span></div><button id="clear" class="secondary" type="button">New chat</button></div>
+    <div id="chat" aria-live="polite"><div class="bubble assistant">Hello! I'm your AI Study Assistant. What subject are you studying today?</div></div>
+    <form id="chat-form"><label class="sr-only" for="question">Your question</label><textarea id="question" rows="2" placeholder="Ask a study question…" required></textarea><button id="send" type="submit">Send ↗</button></form>
+    <p class="hint">Tip: Ask for a definition, an example, or a step-by-step explanation.</p>
+  </section>
+</main>
+<footer>AI Study Assistant · Student MVP</footer>
+<script src="/app.js"></script>
+</body></html>
